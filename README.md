@@ -22,6 +22,8 @@ Aktuelles Update: `1.0.2` mit erweiterten Laborwerten für Harnsäure, ApoB/ApoA
 
 ### Persönliche Kurplanung
 
+<img src="Plan.jpg" alt="CycleMultiTool - Persönliche Kurplanung" width="900">
+
 <img src="01_planning_light.png" alt="CycleMultiTool - Persönliche Kurplanung" width="900">
 
 ### Kurplan und Verlauf
